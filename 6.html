@@ -27,6 +27,7 @@
 
       position: relative;
       overflow: hidden;
+      padding: 0 !important;
       color: var(--hero-text);
       background: #040436;
     }
@@ -78,11 +79,9 @@
       background-size: cover;
       background-position: center;
       background-repeat: no-repeat;
-
-      transform: scale(1.03);
     }
 
-    /* SOBREPOSIÇÃO ESCURA */
+    /* SOBREPOSIÇÃO LEVE PARA LEITURA */
     .hero-carousel .hero-slide::after {
       content: "";
       position: absolute;
@@ -91,9 +90,9 @@
 
       background: linear-gradient(
         90deg,
-        rgba(4, 4, 54, .94) 0%,
-        rgba(4, 4, 54, .78) 48%,
-        rgba(4, 4, 54, .40) 100%
+        rgba(4, 4, 54, .72) 0%,
+        rgba(4, 4, 54, .48) 50%,
+        rgba(4, 4, 54, .18) 100%
       );
     }
 
@@ -177,7 +176,7 @@
       }
 
       .hero-carousel .hero-slide::after {
-        background: rgba(4, 4, 54, .82);
+        background: linear-gradient(180deg, rgba(4, 4, 54, .52) 0%, rgba(4, 4, 54, .68) 100%);
       }
     }
 
@@ -223,7 +222,7 @@
 
         <div class="hero-inner">
 
-          <span class="eyebrow">Trabalhos publicados · 00bhother</span>
+          <span class="eyebrow">Trabalhos publicados · <span style="color:#fff">00bhother</span></span>
 
           <h1>
             Sites entregues.
@@ -381,7 +380,7 @@
 
         ·
 
-        <a href="https://wa.me/554396350864">
+        <a href="https://wa.me/5543996350864">
           WhatsApp (43) 99635-0864
         </a>
       </div>

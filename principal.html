@@ -27,6 +27,7 @@
 
       position: relative;
       overflow: hidden;
+      padding: 0 !important;
       color: var(--hero-text);
       background: #040436;
     }
@@ -70,22 +71,22 @@
       background-repeat: no-repeat;
     }
 
-    /* Fotos reais de fundo com sobreposição escura */
+    /* Fotos reais de fundo ocupando todo o banner */
     .hero-carousel .hero-slide:nth-child(1) {
       background-image:
-        linear-gradient(90deg, rgba(4, 4, 54, .94), rgba(4, 4, 54, .68)),
+        linear-gradient(90deg, rgba(4, 4, 54, .72) 0%, rgba(4, 4, 54, .32) 100%),
         url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1800&q=85");
     }
 
     .hero-carousel .hero-slide:nth-child(2) {
       background-image:
-        linear-gradient(90deg, rgba(4, 4, 54, .94), rgba(4, 4, 54, .68)),
+        linear-gradient(90deg, rgba(4, 4, 54, .72) 0%, rgba(4, 4, 54, .32) 100%),
         url("https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1800&q=85");
     }
 
     .hero-carousel .hero-slide:nth-child(3) {
       background-image:
-        linear-gradient(90deg, rgba(4, 4, 54, .94), rgba(4, 4, 54, .68)),
+        linear-gradient(90deg, rgba(4, 4, 54, .72) 0%, rgba(4, 4, 54, .32) 100%),
         url("https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1800&q=85");
     }
 
@@ -207,7 +208,7 @@
       <article class="hero-slide active">
         <div class="hero-inner">
 
-          <span class="eyebrow">Estúdio digital · 00bhother</span>
+          <span class="eyebrow">Estúdio digital · <span style="color:#fff">00bhother</span></span>
 
           <h1>
             Seu negócio merece<br>

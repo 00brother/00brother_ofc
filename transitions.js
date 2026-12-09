@@ -93,6 +93,65 @@
     }
   }
 
+  // Rodapé preto estruturado e elegante em todas as páginas
+  const footer = document.querySelector(".site-footer");
+  if (footer) {
+    footer.innerHTML = `
+      <div class="footer-shell">
+        <div class="footer-grid">
+          <div class="footer-brand-col">
+            <strong class="footer-brand-name">00bhother</strong>
+            <p class="footer-tagline">
+              Ideias que ganham forma na web. Criação de sites profissionais, sistemas modernos e experiências digitais pensadas para valorizar a sua marca.
+            </p>
+            <a class="footer-cta" href="9.html">Solicitar orçamento ↗</a>
+          </div>
+
+          <div>
+            <h3 class="footer-col-title">Navegação</h3>
+            <nav class="footer-nav" aria-label="Links do rodapé">
+              <a href="principal.html">Início</a>
+              <a href="6.html">Sites entregues</a>
+              <a href="7.html">Portfólio da equipe</a>
+              <a href="8.html">Planos e serviços</a>
+              <a href="9.html">Pedir orçamento</a>
+            </nav>
+          </div>
+
+          <div>
+            <h3 class="footer-col-title">Atendimento</h3>
+            <div class="footer-contact-list">
+              <a class="footer-contact-card" href="mailto:00brotherempresa@gmail.com">
+                <span class="footer-contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                </span>
+                <span class="footer-contact-meta">
+                  <span class="footer-contact-label">E-mail oficial</span>
+                  <span class="footer-contact-value">00brotherempresa@gmail.com</span>
+                </span>
+              </a>
+
+              <a class="footer-contact-card" href="https://wa.me/5543996350864">
+                <span class="footer-contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </span>
+                <span class="footer-contact-meta">
+                  <span class="footer-contact-label">WhatsApp</span>
+                  <span class="footer-contact-value">(43) 99635-0864</span>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2026 <strong>00bhother</strong>. Todos os direitos reservados.</span>
+          <span>Estúdio Digital · Desenvolvimento &amp; Design</span>
+        </div>
+      </div>
+    `;
+  }
+
   const reduceMotion = window.matchMedia(
     "(prefers-reduced-motion: reduce)"
   ).matches;

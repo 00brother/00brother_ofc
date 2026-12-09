@@ -34,80 +34,56 @@
       flex-direction: column;
       background:
         linear-gradient(
-          120deg,
-          rgba(4, 4, 54, .94),
-          rgba(4, 4, 54, .82),
-          rgba(4, 4, 54, .92)
+          135deg,
+          rgba(2, 2, 43, .76) 0%,
+          rgba(4, 4, 54, .58) 50%,
+          rgba(2, 2, 43, .82) 100%
         ),
-        url("assets/fundo-boas-vindas.jpg") center/cover no-repeat;
+        url("https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=2000&q=85") center/cover no-repeat;
       background-attachment: fixed;
     }
 
     .welcome-main {
       flex: 1;
       width: 100%;
-      min-height: 80vh;
+      min-height: 100vh;
       display: flex;
       justify-content: center;
       align-items: center;
-      padding: 65px 22px;
+      padding: clamp(32px, 6vh, 64px) 22px 64px;
     }
 
     .welcome-content {
       width: 100%;
-      max-width: 850px;
+      max-width: 820px;
       text-align: center;
+      margin-top: -4vh;
       animation: welcomeIn 1s ease both;
     }
 
-    .welcome-logo {
-      display: block;
-      width: min(100%, 370px);
-      max-height: 185px;
-      object-fit: contain;
-      background: #fff;
-      padding: 10px;
-      border-radius: 13px;
-      margin: 0 auto 36px;
-      box-shadow: 0 15px 45px rgba(0,0,0,.35);
-    }
-
-    .welcome-badge {
-      display: inline-block;
-      border: 1px solid #c48e25;
-      color: #e0b04e;
-      border-radius: 30px;
-      padding: 9px 20px;
-      font-size: 11px;
-      font-weight: 600;
-      letter-spacing: 2px;
-      margin-bottom: 22px;
-    }
-
-    .welcome-content h1 {
-      font-size: clamp(34px, 6vw, 59px);
-      line-height: 1.15;
-      margin: 0 0 23px;
+    .welcome-brand {
+      font-size: clamp(3rem, 10.5vw, 6.6rem);
       font-weight: 800;
-    }
-
-    .welcome-content h1 span {
-      color: #e0b04e;
+      line-height: 1.02;
+      letter-spacing: -1.5px;
+      color: #ffffff;
+      margin: 0 0 clamp(48px, 8vh, 84px);
+      text-shadow: 0 12px 36px rgba(0, 0, 0, .5);
     }
 
     .welcome-description {
-      max-width: 690px;
+      max-width: 700px;
       margin: 0 auto;
-      color: #e0e6ec;
-      font-size: 15px;
-      line-height: 1.9;
+      color: #ffffff;
+      font-size: 16.5px;
+      font-weight: 700;
+      line-height: 1.75;
+      text-shadow: 0 3px 14px rgba(0, 0, 0, .48);
     }
 
     .welcome-actions {
       display: flex;
       justify-content: center;
-      flex-wrap: wrap;
-      gap: 15px;
       margin-top: 36px;
     }
 
@@ -115,9 +91,9 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      min-height: 51px;
-      padding: 14px 28px;
-      border-radius: 8px;
+      min-height: 52px;
+      padding: 14px 32px;
+      border-radius: 10px;
       font-weight: 700;
       text-decoration: none;
       transition: .25s ease;
@@ -130,17 +106,7 @@
     .welcome-primary {
       color: #040436;
       background: linear-gradient(135deg, #e0b04e, #c48e25);
-      box-shadow: 0 7px 22px rgba(196,142,37,.22);
-    }
-
-    .welcome-secondary {
-      color: #fff;
-      border: 1px solid rgba(224,176,78,.7);
-      background: rgba(255,255,255,.04);
-    }
-
-    .welcome-secondary:hover {
-      background: rgba(196,142,37,.13);
+      box-shadow: 0 8px 26px rgba(196, 142, 37, .32);
     }
 
     @keyframes welcomeIn {
@@ -160,21 +126,11 @@
       }
 
       .welcome-main {
-        min-height: auto;
         padding: 45px 20px 55px;
       }
 
-      .welcome-logo {
-        width: min(100%, 290px);
-        margin-bottom: 28px;
-      }
-
       .welcome-description {
-        font-size: 14px;
-      }
-
-      .welcome-actions {
-        flex-direction: column;
+        font-size: 15px;
       }
 
       .welcome-btn {
@@ -201,38 +157,18 @@
   <main class="welcome-main">
     <div class="welcome-content">
 
-      <img
-        class="welcome-logo"
-        src="assets/logo-00brother-original.jpeg"
-        alt="Logo original da 00bhother"
-      >
-
-      <div class="welcome-badge">
-        PLATAFORMA EXCLUSIVA
-      </div>
-
-      <h1>
-        Bem-vindo à <span>00bhother</span>
-      </h1>
+      <h1 class="welcome-brand">00bhother</h1>
 
       <p class="welcome-description">
-        Você está acessando a plataforma da 00bhother,
-        voltada ao desenvolvimento de aplicações com
-        impacto social e inovação tecnológica.
-        Criamos experiências digitais que conectam ideias,
-        pessoas e oportunidades.
+        Você está acessando o site da 00bhother. Criamos sites profissionais e
+        experiências digitais modernas com um objetivo claro: impulsionar o seu
+        negócio, fortalecer a sua marca e transformar visitantes em novos clientes.
       </p>
 
       <div class="welcome-actions">
-
         <a href="principal.html" class="welcome-btn welcome-primary">
           Conhecer a 00bhother →
         </a>
-
-        <a href="9.html" class="welcome-btn welcome-secondary">
-          Saiba Mais
-        </a>
-
       </div>
 
     </div>

@@ -10,6 +10,153 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="site.css">
+  <style>
+    /* CARROSSEL */
+    .hero.hero-carousel {
+      --hero-accent: #c48e25;
+      --hero-text: #ffffff;
+      --hero-muted: #e0e5eb;
+      --hero-button-text: #040436;
+
+      position: relative;
+      overflow: hidden;
+      padding: 0 !important;
+      color: var(--hero-text);
+      background: #040436;
+    }
+
+    .hero-carousel .hero-slides {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      width: 100%;
+    }
+
+    .hero-carousel .hero-slide {
+      grid-area: 1 / 1;
+      position: relative;
+      isolation: isolate;
+      display: flex;
+      align-items: center;
+      min-height: 470px;
+      padding: 80px 24px;
+      box-sizing: border-box;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(18px);
+      transition: opacity .8s ease, transform .8s ease, visibility .8s;
+      pointer-events: none;
+    }
+
+    .hero-carousel .hero-slide::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+      background-image: var(--hero-image);
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+
+    .hero-carousel .hero-slide::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: linear-gradient(
+        90deg,
+        rgba(4, 4, 54, .72) 0%,
+        rgba(4, 4, 54, .48) 50%,
+        rgba(4, 4, 54, .18) 100%
+      );
+    }
+
+    .hero-carousel .hero-slide.active {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+
+    .hero-carousel .hero-inner {
+      width: min(100%, 1100px);
+      margin: 0 auto;
+    }
+
+    .hero-carousel .eyebrow {
+      color: #c48e25 !important;
+    }
+
+    .hero-carousel h1 {
+      color: #ffffff !important;
+    }
+
+    .hero-carousel p {
+      color: #e0e5eb !important;
+    }
+
+    .hero-carousel .btn-gold {
+      background: #c48e25 !important;
+      color: #040436 !important;
+      border-color: #c48e25 !important;
+    }
+
+    .hero-carousel .btn-outline {
+      color: #ffffff !important;
+      border-color: #ffffff !important;
+    }
+
+    .hero-carousel .hero-dots {
+      position: absolute;
+      bottom: 18px;
+      left: 0;
+      right: 0;
+      z-index: 2;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .hero-carousel .hero-dot {
+      width: 10px;
+      height: 10px;
+      padding: 0;
+      border: 0;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, .5);
+      cursor: pointer;
+      transition: all .35s ease;
+    }
+
+    .hero-carousel .hero-dot.active {
+      width: 30px;
+      background: #c48e25;
+    }
+
+    .hero-carousel .hero-dot:focus-visible {
+      outline: 2px solid #ffffff;
+      outline-offset: 4px;
+    }
+
+    @media (max-width: 600px) {
+      .hero-carousel .hero-slide {
+        min-height: 440px;
+        padding: 65px 20px;
+      }
+
+      .hero-carousel .hero-slide::after {
+        background: linear-gradient(180deg, rgba(4, 4, 54, .52) 0%, rgba(4, 4, 54, .68) 100%);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero-carousel .hero-slide,
+      .hero-carousel .hero-dot {
+        transition: none;
+      }
+    }
+  </style>
 </head>
 <body>
   <header class="site-header">
@@ -25,16 +172,57 @@
     </div>
   </header>
 
-  <section class="hero">
-    <div class="hero-inner">
-      <span class="eyebrow">Conheça nosso trabalho</span>
-      <h1>Portfólios da equipe.</h1>
-      <p>Explore os projetos e competências de cada profissional. Cada perfil individual reúne habilidades, áreas de atuação e experiências desenvolvidas.</p>
-      <div class="actions">
-        <a class="btn btn-gold" href="#equipe">Conhecer profissionais ↗</a>
-        <a class="btn btn-outline" href="9.html">Conversar sobre um projeto</a>
-      </div>
+  <section class="hero hero-carousel">
+    <div class="hero-slides">
+
+      <!-- BANNER 1 -->
+      <article
+        class="hero-slide active"
+        style="--hero-image: url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=2000&q=85')">
+        <div class="hero-inner">
+          <span class="eyebrow">Conheça nosso trabalho · <span style="color:#fff">00bhother</span></span>
+          <h1>Portfólios da equipe.</h1>
+          <p>Explore os projetos e competências de cada profissional. Cada perfil individual reúne habilidades, áreas de atuação e experiências desenvolvidas.</p>
+          <div class="actions">
+            <a class="btn btn-gold" href="#equipe">Conhecer profissionais ↗</a>
+            <a class="btn btn-outline" href="9.html">Conversar sobre um projeto</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- BANNER 2 -->
+      <article
+        class="hero-slide"
+        style="--hero-image: url('https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=2000&q=85')">
+        <div class="hero-inner">
+          <span class="eyebrow">Talentos e especialidades</span>
+          <h1>Desenvolvimento,<br>design e estratégia.</h1>
+          <p>Do front-end ao back-end, cada integrante contribui com foco técnico e visual para tirar projetos do papel.</p>
+          <div class="actions">
+            <a class="btn btn-gold" href="#equipe">Ver perfis da equipe ↗</a>
+            <a class="btn btn-outline" href="6.html">Ver sites entregues</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- BANNER 3 -->
+      <article
+        class="hero-slide"
+        style="--hero-image: url('https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=2000&q=85')">
+        <div class="hero-inner">
+          <span class="eyebrow">Vamos construir juntos</span>
+          <h1>Pronto para criar<br>seu próximo projeto?</h1>
+          <p>Conte sua ideia para nossa equipe e receba uma proposta alinhada ao que o seu negócio precisa.</p>
+          <div class="actions">
+            <a class="btn btn-gold" href="9.html">Solicitar orçamento ↗</a>
+            <a class="btn btn-outline" href="8.html">Conhecer planos</a>
+          </div>
+        </div>
+      </article>
+
     </div>
+
+    <div class="hero-dots" aria-label="Escolher banner"></div>
   </section>
 
   <main class="container" id="equipe">
@@ -66,6 +254,66 @@
   <div class="page-transition" aria-hidden="true"></div>
   <script src="equipe.js"></script>
   <script>renderTeam("portfolio-team");</script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const carousel = document.querySelector(".hero-carousel");
+      if (!carousel) return;
+
+      const slides = Array.from(carousel.querySelectorAll(".hero-slide"));
+      const dotsContainer = carousel.querySelector(".hero-dots");
+      if (!slides.length || !dotsContainer) return;
+
+      let current = 0;
+      let timer;
+
+      slides.forEach((_, index) => {
+        const dot = document.createElement("button");
+        dot.type = "button";
+        dot.className = "hero-dot";
+        dot.setAttribute("aria-label", "Mostrar banner " + (index + 1));
+
+        dot.addEventListener("click", () => {
+          showSlide(index);
+          startTimer();
+        });
+
+        dotsContainer.appendChild(dot);
+      });
+
+      const dots = Array.from(dotsContainer.querySelectorAll(".hero-dot"));
+
+      function showSlide(index) {
+        slides[current].classList.remove("active");
+        dots[current].classList.remove("active");
+        dots[current].setAttribute("aria-current", "false");
+
+        current = index;
+
+        slides[current].classList.add("active");
+        dots[current].classList.add("active");
+        dots[current].setAttribute("aria-current", "true");
+      }
+
+      function nextSlide() {
+        showSlide((current + 1) % slides.length);
+      }
+
+      function startTimer() {
+        clearInterval(timer);
+        if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+          timer = setInterval(nextSlide, 5000);
+        }
+      }
+
+      showSlide(0);
+      startTimer();
+
+      carousel.addEventListener("mouseenter", () => clearInterval(timer));
+      carousel.addEventListener("mouseleave", () => startTimer());
+      carousel.addEventListener("focusin", () => clearInterval(timer));
+      carousel.addEventListener("focusout", () => startTimer());
+    });
+  </script>
   <script src="transitions.js"></script>
 </body>
 </html>
