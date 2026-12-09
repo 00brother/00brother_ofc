@@ -33,11 +33,11 @@
       display: flex;
       flex-direction: column;
       background:
-        linear-gradient(
-          135deg,
-          rgba(2, 2, 43, .76) 0%,
-          rgba(4, 4, 54, .58) 50%,
-          rgba(2, 2, 43, .82) 100%
+        radial-gradient(
+          circle at 50% 48%,
+          rgba(2, 2, 32, .58) 0%,
+          rgba(2, 2, 38, .76) 65%,
+          rgba(2, 2, 43, .90) 100%
         ),
         url("https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=2000&q=85") center/cover no-repeat;
       background-attachment: fixed;
@@ -50,35 +50,42 @@
       display: flex;
       justify-content: center;
       align-items: center;
-      padding: clamp(32px, 6vh, 64px) 22px 64px;
+      padding: clamp(28px, 5vh, 56px) 20px;
     }
 
     .welcome-content {
       width: 100%;
-      max-width: 820px;
+      max-width: 780px;
       text-align: center;
-      margin-top: -4vh;
+      padding: clamp(34px, 5vw, 56px) clamp(22px, 4.5vw, 54px);
+      border-radius: 26px;
+      background: rgba(2, 2, 32, .64);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(240, 222, 182, .22);
+      box-shadow: 0 24px 65px rgba(0, 0, 0, .52);
       animation: welcomeIn 1s ease both;
     }
 
     .welcome-brand {
-      font-size: clamp(3rem, 10.5vw, 6.6rem);
+      font-size: clamp(3rem, 10.5vw, 6.2rem);
       font-weight: 800;
       line-height: 1.02;
       letter-spacing: -1.5px;
       color: #ffffff;
-      margin: 0 0 clamp(48px, 8vh, 84px);
-      text-shadow: 0 12px 36px rgba(0, 0, 0, .5);
+      margin: 0 0 clamp(34px, 5.5vh, 54px);
+      text-shadow: 0 10px 30px rgba(0, 0, 0, .45);
     }
 
     .welcome-description {
-      max-width: 700px;
+      max-width: 640px;
       margin: 0 auto;
-      color: #ffffff;
-      font-size: 16.5px;
-      font-weight: 700;
+      color: #f0deb6;
+      font-size: clamp(16px, 1.8vw, 18px);
+      font-weight: 600;
       line-height: 1.75;
-      text-shadow: 0 3px 14px rgba(0, 0, 0, .48);
+      letter-spacing: 0.15px;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, .55);
     }
 
     .welcome-actions {
@@ -126,7 +133,12 @@
       }
 
       .welcome-main {
-        padding: 45px 20px 55px;
+        padding: 32px 16px;
+      }
+
+      .welcome-content {
+        padding: 30px 18px;
+        border-radius: 20px;
       }
 
       .welcome-description {
