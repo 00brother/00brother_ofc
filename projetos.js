@@ -1,5 +1,5 @@
 /*
-PAINEL DE PROJETOS — 00BROTHER
+PAINEL DE PROJETOS — 00BHOTHER
 */
 const projetos = [
   {
@@ -16,6 +16,30 @@ const projetos = [
     descricao: "Plataforma digital moderna para barbearia profissional, destacando serviços especializados de corte e barba, atendimento personalizado e contato ágil.",
     imagem: "",
     link: "https://fonsati-do-corte.vercel.app/",
+    entregue: true
+  },
+  {
+    pessoa: "",
+    titulo: "Conheça o Unidade Polo",
+    descricao: "Portal institucional do Colégio Estadual Unidade Polo reunindo estrutura, história, números, avisos e informações sobre matrículas em um só lugar.",
+    imagem: "",
+    link: "https://unidade-polo-nine.vercel.app/",
+    entregue: true
+  },
+  {
+    pessoa: "",
+    titulo: "PoloCoin",
+    descricao: "Sistema escolar de recompensas, avaliações de alunos e pontuação PoloCoin.",
+    imagem: "",
+    link: "https://polo-coin-three.vercel.app/",
+    entregue: true
+  },
+  {
+    pessoa: "",
+    titulo: "Pré-Conselho Escolar Digital",
+    descricao: "Sistema digital de preenchimento, organização e arquivamento de fichas de pré-conselho de classe do Colégio Estadual Unidade Polo.",
+    imagem: "",
+    link: "https://sistema-escola-polo.vercel.app/",
     entregue: true
   }
 ];

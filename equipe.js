@@ -1,6 +1,6 @@
 /*
 =========================================================
-CADASTRO DA EQUIPE — 00BROTHER
+CADASTRO DA EQUIPE — 00BHOTHER
 =========================================================
 */
 const equipe = [
@@ -8,7 +8,7 @@ const equipe = [
     pessoa: "gabriel",
     nome: "Gabriel",
     funcao: "Fundador & Desenvolvedor Front-end",
-    descricao: "Fundador e proprietário da 00Brother. Lidera a direção estratégica da empresa e atua diretamente no desenvolvimento front-end dos projetos, garantindo interfaces responsivas, modernas e de alto impacto visual.",
+    descricao: "Fundador e proprietário da 00bhother. Lidera a direção estratégica da empresa e atua diretamente no desenvolvimento front-end dos projetos, garantindo interfaces responsivas, modernas e de alto impacto visual.",
     competencias: [
       "Liderança e Visão de Produto",
       "Desenvolvimento Front-end",
@@ -23,7 +23,7 @@ const equipe = [
     pessoa: "susana",
     nome: "Susana",
     funcao: "Divulgação & Vendas",
-    descricao: "Responsável pelo setor de divulgação comercial e vendas na 00Brother. Especialista em prospecção de clientes, relacionamento comercial e posicionamento de mercado para potencializar os resultados dos projetos.",
+    descricao: "Responsável pelo setor de divulgação comercial e vendas na 00bhother. Especialista em prospecção de clientes, relacionamento comercial e posicionamento de mercado para potencializar os resultados dos projetos.",
     competencias: [
       "Vendas Consultivas",
       "Divulgação e Marketing Digital",
@@ -78,21 +78,6 @@ const equipe = [
       "Atendimento Consultivo a Clientes"
     ],
     foto: ""
-  },
-  {
-    pessoa: "perola",
-    nome: "Pérola",
-    funcao: "Designer & Identidade Visual",
-    descricao: "Designer da 00Brother, responsável pela identidade visual das marcas, estética gráfica, harmonia tipográfica e criação de interfaces pensadas para a melhor experiência do usuário.",
-    competencias: [
-      "Design de Interface (UI)",
-      "Experiência do Usuário (UX)",
-      "Criação de Identidade Visual e Branding",
-      "Harmonia de Cores e Tipografia",
-      "Design Responsivo para Mobile e Desktop",
-      "Criação de Banners e Peças Gráficas"
-    ],
-    foto: ""
   }
 ];
 
@@ -112,7 +97,7 @@ function teamCard(person) {
 
   return `<article class="card team-card">
     ${teamPhoto(person)}
-    <span class="tag">Equipe 00Brother</span>
+    <span class="tag">Equipe 00bhother</span>
     <h3>${person.nome}</h3>
     <strong class="team-role">${person.funcao || "Função a definir"}</strong>
     <p>${person.descricao || ""}</p>
