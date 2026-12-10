@@ -1,5 +1,5 @@
 /*
-PAINEL DE PROJETOS — 00BHOTHER
+PAINEL DE PROJETOS — 00BROTHER
 */
 const projetos = [
   {

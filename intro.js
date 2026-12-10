@@ -13,14 +13,14 @@
     closed = true;
     intro.classList.add("intro-leaving");
 
-    sessionStorage.setItem("00bhother-intro-seen", "1");
+    sessionStorage.setItem("00brother-intro-seen", "1");
 
     setTimeout(() => {
       window.location.replace("boas-vindas.html");
     }, 450);
   }
 
-  if (sessionStorage.getItem("00bhother-intro-seen") === "1") {
+  if (sessionStorage.getItem("00brother-intro-seen") === "1") {
     window.location.replace("boas-vindas.html");
     return;
   }

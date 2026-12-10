@@ -100,7 +100,7 @@
       <div class="footer-shell">
         <div class="footer-grid">
           <div class="footer-brand-col">
-            <strong class="footer-brand-name">00bhother</strong>
+            <strong class="footer-brand-name">00brother</strong>
             <p class="footer-tagline">
               Ideias que ganham forma na web. Criação de sites profissionais, sistemas modernos e experiências digitais pensadas para valorizar a sua marca.
             </p>
@@ -145,7 +145,7 @@
         </div>
 
         <div class="footer-bottom">
-          <span>© 2026 <strong>00bhother</strong>. Todos os direitos reservados.</span>
+          <span>© 2026 <strong>00brother</strong>. Todos os direitos reservados.</span>
           <span>Estúdio Digital · Desenvolvimento &amp; Design</span>
         </div>
       </div>
