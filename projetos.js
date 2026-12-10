@@ -41,6 +41,24 @@ const projetos = [
     imagem: "",
     link: "https://sistema-escola-polo.vercel.app/",
     entregue: true
+  },
+  {
+    pessoa: "benjamin",
+    titulo: "Portfólio — Benjamin",
+    tag: "Portfólio Pessoal",
+    descricao: "Portfólio pessoal de Benjamin reunindo projetos desenvolvidos, habilidades Full Stack e soluções digitais criadas.",
+    imagem: "",
+    link: "https://portfolio-ddlc-n.vercel.app/",
+    entregue: false
+  },
+  {
+    pessoa: "gabriel",
+    titulo: "Portfólio — Gabriel",
+    tag: "Portfólio Pessoal",
+    descricao: "Portfólio pessoal de Gabriel apresentando seus projetos front-end, interfaces modernas e trabalhos digitais.",
+    imagem: "",
+    link: "https://gabriel-ebon-ten.vercel.app/",
+    entregue: false
   }
 ];
 
@@ -57,7 +75,7 @@ function projectCard(p) {
   return `<article class="card project-card">
     ${img}
     <div class="project-content">
-      <span class="tag">Site Entregue</span>
+      <span class="tag">${p.tag || "Site Entregue"}</span>
       <h3>${p.titulo}</h3>
       <p>${p.descricao}</p>
       ${link}

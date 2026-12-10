@@ -17,7 +17,8 @@ const equipe = [
       "Arquitetura de Interfaces (UI)",
       "Atendimento Estratégico ao Cliente"
     ],
-    foto: ""
+    foto: "",
+    portfolio: "https://gabriel-ebon-ten.vercel.app/"
   },
   {
     pessoa: "susana",
@@ -77,7 +78,8 @@ const equipe = [
       "Resolução Rápida de Demandas Técnicas",
       "Atendimento Consultivo a Clientes"
     ],
-    foto: ""
+    foto: "",
+    portfolio: "https://portfolio-ddlc-n.vercel.app/"
   }
 ];
 
@@ -102,7 +104,10 @@ function teamCard(person) {
     <strong class="team-role">${person.funcao || "Função a definir"}</strong>
     <p>${person.descricao || ""}</p>
     ${skillsPills ? `<div class="team-skills-preview">${skillsPills}</div>` : ""}
-    <a class="project-link" href="${file}">Ver perfil e competências →</a>
+    <div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:auto">
+      <a class="project-link" href="${file}">Ver perfil e competências →</a>
+      ${person.portfolio ? `<a class="project-link" href="${person.portfolio}" target="_blank" rel="noopener noreferrer">Acessar portfólio ↗</a>` : ""}
+    </div>
   </article>`;
 }
 
